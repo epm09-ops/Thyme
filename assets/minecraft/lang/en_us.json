@@ -104,5 +104,9 @@
   "block.minecraft.jungle_boat": "Kapok Boat",
   "block.minecraft.jungle_chest_boat": "Kapok Boat with Chest",
   "block.minecraft.jungle_leaves": "Kapok Leaves",
-  "block.minecraft.jungle_sapling": "Kapok Sapling"
+  "block.minecraft.jungle_sapling": "Kapok Sapling",
+  "block.minecraft.jungle_hanging_sign": "Kapok Hanging Sign",
+  "block.minecraft.big_dripleaf": "Large Colocasia",
+  "block.minecraft.small_dripleaf": "Small Colocasia"
+
 }
