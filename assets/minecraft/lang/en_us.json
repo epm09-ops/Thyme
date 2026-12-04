@@ -1,4 +1,5 @@
 {
+  "item.minecraft.smooth_stone": "Polished Stone",
   "item.minecraft.deepslate": "Slate",
   "item.minecraft.deepslate_coal_ore": "Slate Coal Ore",
   "item.minecraft.deepslate_iron_ore": "Slate Iron Ore",
@@ -104,5 +105,4 @@
   "item.minecraft.jungle_chest_boat": "Kapok Boat with Chest",
   "item.minecraft.jungle_leaves": "Kapok Leaves",
   "item.minecraft.jungle_sapling": "Kapok Sapling"
-
 }
